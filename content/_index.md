@@ -24,7 +24,7 @@ style = "secondary"
 eyebrow = "NEXT MILESTONE"
 heading = "S-CORE 1.0 is shipped"
 date = "Dec 15, 2026"
-summary = "The 1.0 release brings selected platform modules, verification evidence and qualifiable process state together."
+summary_lines = ["The 1.0 release brings selected platform modules,", "verification evidence and qualifiable process state together."]
 primary_label = "Explore the 1.0 release notes"
 primary_href = "https://eclipse-score.github.io/reference_integration/v1.0.0/releases/releases.html"
 primary_external = true
@@ -65,6 +65,14 @@ description = "Discover how Eclipse S-CORE supports precise safety governance an
 action = "Read safety documentation"
 icon = "images/home/icons/protect.svg"
 url = "https://eclipse-score.github.io/score/main/safety/index.html"
+external = true
+
+[[start_here.items]]
+title = "S-CORE Verified"
+description = "Learn how a shared Technology Compatibility Kit will test products against a specific S-CORE release."
+action = "Explore the Verified Program"
+icon = "images/home/icons/checklist.svg"
+url = "https://eclipsesdv.org/eclipse-s-core-verified-program/"
 external = true
 
 [safety_note]
